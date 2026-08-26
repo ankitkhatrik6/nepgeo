@@ -5,6 +5,7 @@
 [![npm version](https://img.shields.io/npm/v/nepgeo.svg?style=flat-square)](https://www.npmjs.com/package/nepgeo)
 [![npm downloads](https://img.shields.io/npm/dm/nepgeo.svg?style=flat-square)](https://www.npmjs.com/package/nepgeo)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg?style=flat-square)](https://www.typescriptlang.org)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ankitkhatrik6/nepgeo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Coverage](https://img.shields.io/badge/Coverage-100%25-brightgreen.svg?style=flat-square)]()
 
